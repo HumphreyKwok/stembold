@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Stembold</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1><b>Stem</b>bold</h1>
+    <label class="row">
+      <span>Bold word starts</span>
+      <input type="checkbox" role="switch" id="everywhere" />
+    </label>
+    <label class="row" id="site-row">
+      <span>On <span id="site-name">this site</span></span>
+      <input type="checkbox" role="switch" id="site" />
+    </label>
+    <p id="hint" role="status" hidden></p>
+    <script src="../src/settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
