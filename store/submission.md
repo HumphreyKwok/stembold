@@ -7,7 +7,7 @@ The exact text and files used for the store listing.
 1. Register once at https://chrome.google.com/webstore/devconsole. Google charges a one-time fee
    and requires 2-Step Verification. The account's email address cannot be changed later.
 2. Run `scripts/package.sh`, or download the zip from the matching GitHub release.
-3. Click **Add new item** and upload `stembold-1.0.0.zip`.
+3. Click **Add new item** and upload `stembold-1.0.1.zip`.
 4. Fill in the tabs with the text below.
 5. Click **Submit for review**.
 
@@ -15,6 +15,8 @@ Google says most reviews take a few days, and some take a few weeks. New develop
 that run on all sites can take longer.
 
 ## Store listing tab
+
+**Name:** Stembold: bold the start of English words (from `name` in `manifest.json`)
 
 **Description**
 

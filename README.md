@@ -23,7 +23,7 @@ Try it on the website: [stembold.hinzik.dev](https://stembold.hinzik.dev)
 
 Needs Chrome 123 or newer.
 
-1. Download `stembold-1.0.0.zip` from [Releases](https://github.com/HumphreyKwok/stembold/releases)
+1. Download `stembold-1.0.1.zip` from [Releases](https://github.com/HumphreyKwok/stembold/releases)
    and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the unzipped folder.
