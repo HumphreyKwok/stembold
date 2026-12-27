@@ -1,4 +1,4 @@
-![Stembold bolds the start of English words and leaves code alone.](media/banner.png)
+![Stembold. The same sentence with the switch off, then on: the start of each English word turns bold and code stays the same.](media/banner.png)
 
 # Stembold
 
