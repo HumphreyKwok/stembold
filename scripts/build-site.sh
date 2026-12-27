@@ -6,4 +6,4 @@ rm -rf dist/site
 mkdir -p dist/site/extension
 cp -R site/. dist/site/
 cp src/split.js dist/site/extension/
-cp icons/icon-48.png dist/site/
+cp icons/icon-48.png icons/icon-128.png dist/site/
