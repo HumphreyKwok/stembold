@@ -42,7 +42,9 @@ Good to know
 
 **Language:** English
 
-**Homepage URL:** https://github.com/HumphreyKwok/stembold
+**Official URL:** https://stembold.hinzik.dev (first verify it in Google Search Console)
+
+**Homepage URL:** https://stembold.hinzik.dev
 
 **Support URL:** https://github.com/HumphreyKwok/stembold/issues
 
@@ -62,19 +64,19 @@ The store icon comes from the zip.
 Bold the start of English words on web pages to make them easier to read.
 ```
 
-**Why `storage` is needed**
+**storage justification**
 
 ```
 Remembers two settings on the user's computer: whether the extension is on, and the sites where the user switched it off.
 ```
 
-**Why `activeTab` is needed**
+**activeTab justification**
 
 ```
 When the user opens the popup, shows the current site's name next to the switch that turns the extension off for that site.
 ```
 
-**Why access to all sites is needed**
+**Host permission justification** (below activeTab; covers access to all sites)
 
 ```
 The extension restyles English text on whichever pages the user reads, so its content script has to run on all sites. Page text is processed inside the browser. It is never stored or sent anywhere.

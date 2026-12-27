@@ -5,6 +5,8 @@
 A Chrome extension that bolds the start of English words on any web page, so each word is easier to
 pick out. Made for people who read English as a second language.
 
+Try it on the website: [stembold.hinzik.dev](https://stembold.hinzik.dev)
+
 ![The same paragraph without and with Stembold](media/compare.png)
 
 ## What it does
