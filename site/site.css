@@ -1,0 +1,284 @@
+@font-face {
+  font-family: Literata;
+  src: url("fonts/literata.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --ink: #1c1b19; /* matte black */
+  --paper: #fff8e6; /* very light amber */
+  --quiet: #5e584b;
+  --line: #e2d7ba;
+  --gap: clamp(3rem, 11svh, 7rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 6vw, 4rem);
+  color: var(--ink);
+  background: var(--paper);
+  font: 400 1.0625rem/1.6 Literata, Georgia, serif;
+  text-align: center;
+}
+
+h1,
+h2,
+p,
+ul,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+/* Each part fills the window, so no part ever shows a slice of the next one. */
+.screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(2.5rem, 7svh, 5rem) 0;
+}
+
+main {
+  margin: auto 0;
+}
+
+h1 svg {
+  display: block;
+  color: var(--ink);
+  fill: currentColor;
+  width: min(100%, 25rem);
+  height: auto;
+  margin: 0 auto;
+}
+
+.tagline {
+  margin-top: 1.75rem;
+  font-size: 1.1875rem;
+  text-wrap: balance;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.75rem;
+  margin-top: 2.25rem;
+  font-size: 1.0625rem;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.button {
+  padding: 0.6rem 1.35rem;
+  color: var(--paper);
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 0.6rem;
+  text-decoration: none;
+}
+
+.button:hover {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+/* The demo: the only place on the page where the bold effect shows. */
+figure {
+  width: 100%;
+  max-width: 38rem;
+  margin: var(--gap) auto 0;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid var(--ink);
+  border-bottom-color: var(--line);
+  border-radius: 1rem 1rem 0 0;
+  cursor: pointer;
+}
+
+.switch[hidden] {
+  display: none;
+}
+
+.switch input {
+  flex: none;
+  appearance: none;
+  position: relative;
+  width: 2.75rem;
+  height: 1.55rem;
+  margin: 0;
+  border: 1.5px solid var(--ink);
+  border-radius: 1rem;
+  background: var(--paper);
+  cursor: inherit;
+  transition: background 160ms;
+}
+
+.switch input::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0.2rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--ink);
+  translate: 0 -50%;
+  transition:
+    translate 160ms,
+    background 160ms;
+}
+
+.switch input:checked {
+  background: var(--ink);
+}
+
+.switch input:checked::before {
+  background: var(--paper);
+  translate: 1.15rem -50%;
+}
+
+#demo {
+  padding: 2rem 1.5rem 2.25rem;
+  border: 1px solid var(--ink);
+  border-radius: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.switch:not([hidden]) + #demo {
+  border-top: 0;
+  border-radius: 0 0 1rem 1rem;
+}
+
+/* Same thickness as src/content.css in the extension. */
+::highlight(stembold-demo) {
+  text-shadow:
+    min(0.03em, 1px) 0 0 currentColor,
+    max(-0.03em, -1px) 0 0 currentColor;
+}
+
+figcaption {
+  margin-top: 0.9rem;
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+section + section {
+  margin-top: var(--gap);
+}
+
+h2 {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.same {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  list-style: none;
+}
+
+.same li {
+  display: grid;
+  grid-template-rows: 2.75rem auto;
+  align-items: center;
+  justify-items: center;
+  gap: 0.35rem;
+}
+
+.same span {
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.86em;
+}
+
+q {
+  quotes: none;
+}
+
+input[type="text"] {
+  width: 11rem;
+  max-width: 100%;
+  padding: 0.35rem 0.75rem;
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 0.5rem;
+  font: inherit;
+  text-align: center;
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 20rem));
+  justify-content: center;
+  gap: 3rem 5rem;
+}
+
+.answers p {
+  margin-top: 0.5rem;
+  text-wrap: pretty;
+}
+
+footer {
+  margin-top: var(--gap);
+  color: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+footer p + p {
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 42rem) {
+  .same,
+  .answers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .answers p {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
