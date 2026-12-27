@@ -16,7 +16,12 @@ that run on all sites can take longer.
 
 ## Store listing tab
 
-**Name:** Stembold: bold the start of English words (from `name` in `manifest.json`)
+The name and summary cannot be edited in the dashboard. They come from `name` and `description` in
+`manifest.json`, so changing them means uploading a new package.
+
+**Name:** Stembold: bold the start of English words
+
+**Summary:** For people who read English as a second language. Bolds the start of each word so it is easier to pick out. Leaves code alone.
 
 **Description**
 

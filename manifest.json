@@ -3,7 +3,7 @@
   "name": "Stembold: bold the start of English words",
   "short_name": "Stembold",
   "version": "1.0.1",
-  "description": "Bolds the start of English words so they are easier to pick out. Leaves code alone.",
+  "description": "For people who read English as a second language. Bolds the start of each word so it is easier to pick out. Leaves code alone.",
   "homepage_url": "https://github.com/HumphreyKwok/stembold",
   "minimum_chrome_version": "123",
   "permissions": ["storage", "activeTab"],
