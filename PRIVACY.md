@@ -2,7 +2,7 @@
 
 Last updated: 27 December 2026
 
-**Stembold collects no data, sends no data and makes no network requests.**
+**The Stembold extension collects no data, sends no data and makes no network requests.**
 
 ## What it reads
 
@@ -26,6 +26,16 @@ Nothing, with anyone. There are no accounts, analytics, ads or outside services.
 
 Stembold changes how text looks, so a website's own code could detect that it is running, as with
 most extensions that restyle pages. It cannot read your settings.
+
+## The website
+
+This part is about [stembold.hinzik.dev](https://stembold.hinzik.dev), not the extension.
+
+The website counts visits with [Vercel Web Analytics](https://vercel.com/docs/analytics/privacy-policy).
+It uses no cookies. For each visit it records the time, the page, the site you came from, your
+approximate location (country, region and city), and your browser, operating system and device type.
+Repeat visits are recognised for up to 24 hours by a code made from the request. None of this is
+linked to your name, and none of it comes from the extension.
 
 ## Limited use
 
