@@ -5,7 +5,9 @@
 A Chrome extension that bolds the start of English words on any web page, so each word is easier to
 pick out. Made for people who read English as a second language.
 
-Try it on the website: [stembold.hinzik.dev](https://stembold.hinzik.dev)
+**[Add to Chrome][store]** · [Try the live demo](https://stembold.hinzik.dev)
+
+[store]: https://chromewebstore.google.com/detail/stembold-bold-the-start-o/alaaaancnbfambjiogmjfdboeijhmnag
 
 ![The same paragraph without and with Stembold](media/compare.png)
 
@@ -21,7 +23,10 @@ Try it on the website: [stembold.hinzik.dev](https://stembold.hinzik.dev)
 
 ## Install
 
-Needs Chrome 123 or newer.
+Open [Stembold in the Chrome Web Store][store] on a computer with Chrome 123 or newer.
+Select **Add to Chrome**, then **Add extension**. Reload any tabs that were already open.
+
+### Manual installation from GitHub
 
 1. Download `stembold-1.0.1.zip` from [Releases](https://github.com/HumphreyKwok/stembold/releases)
    and unzip it.
